@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    width: 80%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.ass {
+    width: 100%;
+    background: whitesmoke;
+}
+
+.logo {
+    width: 62%;
+    height: 55px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+.asss {
+    width: 62%;
+    height: auto;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.header {
+    width: 100%;
+    height: 555px;
+    background: wheat;
+    background: url(img/background\ photo\(1\).png);
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.main {
+    width: 100%;
+    background: rgb(255, 252, 252);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.nav_item1 {
+    width: 100%;
+    height: 258px;
+    background: whitesmoke;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+
+
+h2 {
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.p {
+    text-align: center;
+    font-family: "News Cycle", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: black;
+}
+
+.p1 {
+    color: black;
+}
+
+h1 {
+    color: aliceblue;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    color: aliceblue;
+}
+
+h3 {
+    text-align: center;
+}
+
+.nav_item2 {
+    width: 33.3%;
+    height: 256px;
+    background: skyblue;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.nav_item3 {
+    width: 66.6%;
+    height: 256px;
+    background: url(img/Layer\ 10.png);
+    background-size: 100% 100%;
+}
+
+.nav_item4 {
+    width: 33.3%;
+    height: 330px;
+    background: rgb(252, 250, 250);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+
+.main1 {
+    width: 66.6%;
+    height: 256px;
+    background: url(img/Layer\ 5.png);
+    background-size: 100% 100%;
+}
+
+.main2 {
+    width: 33.3%;
+    height: 256px;
+    background: skyblue;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+
+.main3{width: 33.3%;
+height: 330px;
+background: rgb(255, 254, 254);
+display: flex;
+align-items: center;
+justify-content: space-around;
+flex-direction: column;
+}
+
+.w1{color: black;}
+.w{color: black;}
+
+
+.footer{width: 100%;
+min-height: 175px;
+background: rgb(248, 248, 242);
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-around;
+flex-wrap: wrap;
+}
+
+.wes{color: black;}
+
+
+.footer_box_text{
+    width: 50%;
+}
+.footer_box_img{
+    display: flex;
+    justify-content: center;
+    width: 50%;
+}
+
+@media screen and (width<576px) {
+    .asss {
+        flex-wrap: wrap;
+        justify-content: space-between;
+
+    }
+
+    h3 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .header {
+        background: url(img/Rectangle\ 5.png);
+        background-size: 100% 100%;
+    }
+
+    .img2 {
+        width: 70%;
+    }
+
+    .main {
+        flex-direction: column;
+    }
+
+    .nav_item2 {
+        background: sandybrown;
+        width: 100%;
+    }
+
+    .nav_item3 {
+        width: 100%;
+    }
+
+    .nav_item4 {
+        width: 100%;
+    }
+    .main1{width: 100%;}
+    .main2{width: 100%;
+    background-color: orange;}
+    .min1{width: 100%;}
+    .min2{width: 100%;}
+
+    .footer_box_text{
+    width: 100%;
+}
+.footer_box_img{
+    width: 100%;
+
+}
+
+
+
+
+@media screen and (width<1024px) and (width>576px) {
+    .asss {
+        flex-wrap: wrap;
+        justify-content: space-between;
+
+
+    }
+
+    h3 {
+        width: 50%;
+        text-align: center;
+    }
+
+    .header {
+        background: url(img/Rectangle\ 3.png);
+        background-size: 100% 100%;
+    }
+
+    .nav_item2 {
+        width: 50%;
+        background: rgb(189, 142, 228);
+    }
+
+    .nav_item3 {
+        width: 50%;
+    }
+
+    .nav_1 {
+        width: 100%;
+    }
+
+    .nav_2 {
+        width: 50%;
+    }
+
+
+    .main1{width: 50%;}
+    .main2{width: 50%;
+    background: rgb(200, 135, 235);}
+
+    .min1{width: 100%;}
+    .min2{width: 50%;}
+}
